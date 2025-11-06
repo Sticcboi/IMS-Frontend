@@ -1,38 +1,92 @@
-.App {
-  text-align: center;
-}
+/* ... (CSS Anda sebelumnya ada di sini) ... */
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
+/* --- Tambahkan CSS Navigasi di Bawah --- */
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.main-nav {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 20px;
+  background-color: #34495e;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin: -20px -20px 20px -20px; /* Menempel ke container luar */
+}
+
+.main-nav a {
   color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
 }
 
-.App-link {
-  color: #61dafb;
+.main-nav a:hover {
+  background-color: #4e6a85;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Mengganti CSS container agar pas dengan navigasi */
+.container {
+  padding: 0;
+  overflow: hidden; /* Penting untuk border-radius navigasi */
+}
+
+/* Beri padding lagi untuk konten di dalam container */
+.container > h1,
+.container > h2,
+.container > p,
+.container > form,
+.container > table {
+  padding: 0 20px 20px 20px;
+}
+.container > h1 {
+  padding-top: 20px;
+}
+
+/* ... (CSS Anda sebelumnya ada di sini) ... */
+
+/* Gantikan CSS .main-nav Anda dengan ini */
+
+.main-nav {
+  display: flex;
+  gap: 10px; /* Saya kurangi sedikit gap-nya untuk ikon nanti */
+  background-color: #34495e;
+  padding: 10px 15px; /* Sedikit disesuaikan padding-nya */
+  margin-bottom: 20px;
+  
+  /* --- BARU: Efek Mengambang --- */
+  border-radius: 8px; /* Tetap pertahankan sudut tumpul */
+  box-shadow: 0 4px 10px -2px rgba(0, 0, 0, 0.15); /* Ini dia sihirnya! */
+}
+
+.main-nav a {
+  display: flex; /* Menggunakan flex untuk menyejajarkan ikon & teks */
+  align-items: center; /* Menjaga ikon & teks tetap di tengah */
+  gap: 8px; /* Jarak antara ikon dan teks */
+  
+  color: #e0e0e0; /* Sedikit lebih terang dari putih murni */
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 8px 12px; /* Dibuat sedikit lebih besar */
+  border-radius: 6px; /* Sudut tumpul yang lebih halus */
+  
+  /* --- BARU: Transisi yang Lebih Canggih --- */
+  transition: all 0.2s ease-in-out; /* Transisi untuk semua properti */
+}
+
+.main-nav a:hover {
+  background-color: #4e6a85;
+  color: #ffffff; /* Putih cerah saat di-hover */
+  
+  /* --- BARU: Efek "Terangkat" --- */
+  transform: translateY(-2px); /* Bergerak ke atas 2px */
+}
+
+/* --- BARU: Style untuk Link yang AKTIF --- */
+.main-nav a.active {
+  background-color: #ffffff; /* Latar belakang putih */
+  color: #34495e; /* Teksnya jadi warna biru gelap */
+  font-weight: 600; /* Dibuat sedikit tebal */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Bayangan kecil di dalam nav */
 }
